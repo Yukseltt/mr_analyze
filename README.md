@@ -1,7 +1,7 @@
 # MR Görüntülerinden Beyin Tümörü Sınıflandırma
 
-MR kesitlerinde tümör / tümör-yok ikili sınıflandırması. Sıfırdan tasarlanan **EytNet** CNN
-ailesi ile hazır omurgalar ve hibrit mimariler aynı veri seti ve aynı protokolle karşılaştırıldı.
+MR kesitlerinde tümör / tümör-yok ikili sınıflandırması. ResNet bloklarına dayanan ve ImageNet
+ağırlıkları olmadan sıfırdan eğitilen **EytNet** CNN ailesi ile hazır omurgalar ve hibrit mimariler aynı veri seti ve aynı protokolle karşılaştırıldı.
 
 ## Sonuçlar
 
